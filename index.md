@@ -14,16 +14,6 @@ Nada de escribir biblias aca. El objetivo de este espacio es:
 -   Mantener un mapa interconectado y de consulta rápida de mi stack técnico.
 --- 
 
-## mapa de entrada 
+## Siguiente paso en el mapa
 
-### Lenguaje
-- [[python/python|Python]]
-
-### Backend
-- [[backend/backend|Backend]]
-
-### AI Engineering
-- [[ai-engineering/ai-engineering|AI Engineering]]
-
-### Deploy
-- [[deploy/deploy|Deploy]]
+- [[introduccion|Introduccion]]

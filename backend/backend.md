@@ -1,2 +1,9 @@
-- [[backend/database|Bases de Datos]]
-- [[backend/fastAPI|FastAPI (API REST)]]
+## Subnodos
+
+- [[API|API]]
+- [[autenticacion_autorizacion|Autenticación]]
+- [[database|Database]]
+
+## Siguiente paso en el mapa
+
+- [[ai-engineering|AI Engineering]]

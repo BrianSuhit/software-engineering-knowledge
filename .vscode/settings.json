@@ -1,0 +1,33 @@
+{
+  // Foam graph colors are configured through foam.graph.views.
+  // Uncomment and edit the settings below when you choose your colors.
+  // "foam.graph.views": [
+  //   {
+  //     "name": "Default",
+  //     // Default note colors: "none", "directory", or "type".
+  //     // "colorBy": "directory",
+  //     // Built-in node colors:
+  //     // "show": {
+  //     //   "tag": { "enabled": true, "color": "#RRGGBB" },
+  //     //   "attachment": { "enabled": true, "color": "#RRGGBB" },
+  //     //   "image": { "enabled": true, "color": "#RRGGBB" },
+  //     //   "placeholder": { "enabled": true, "color": "#RRGGBB" },
+  //     //   "folder": { "enabled": true, "color": "#RRGGBB" }
+  //     // },
+  //     // Note colors for matching groups (path, tag, title, type,
+  //     // or a frontmatter property):
+  //     // "groups": [
+  //     //   {
+  //     //     "id": "backend",
+  //     //     "label": "path=backend",
+  //     //     "color": "#RRGGBB",
+  //     //     "enabled": true,
+  //     //     "match": { "property": "path", "value": "backend" }
+  //     //   }
+  //     // ],
+  //     // Graph background and connecting-line colors:
+  //     // "background": "#RRGGBB",
+  //     // "lineColor": "#RRGGBB"
+  //   }
+  // ]
+}

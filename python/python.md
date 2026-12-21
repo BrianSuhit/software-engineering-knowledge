@@ -20,6 +20,7 @@ es un lenguaje de programación interpretado, de alto nivel, de propósito gener
 - **De propósito general y multiplataforma:** Es portable a múltiples sistemas operativos y se aplica en IA, desarrollo web, automatización, scripting y análisis científico.
 
 --- 
+## Subnodos
 
 - [[sintaxis básica, variables y operadores|Sintaxis Básica, Variables y Operadores]]
 - [[sentencias de control y bucles|Sentencias de Control y Bucles]]
@@ -32,3 +33,7 @@ es un lenguaje de programación interpretado, de alto nivel, de propósito gener
 - [[modulos|Módulos]]
 - [[librerias|Librerías]]
 - [[testing|testing]]
+
+## Siguiente paso en el mapa
+
+- [[backend|Backend]]
