@@ -31,7 +31,7 @@ Para evaluar cada salida existen **dos mecanismos principales** (además de eval
 
 - **Evaluadores deterministas (lo que vemos acá):** Reglas exactas en código común que corren en microsegundos o milisegundos, sin costo y con resultado idéntico en cada corrida (por ejemplo, `IsInstance` para validar tipo, `EqualsExpected` para coincidencia exacta, `Contains` para texto obligatorio o prohibido y `MaxDuration` para latencia máxima).
 
-- **LLM-as-a-Judge ([[evals llm judge]]):** Delega la evaluación en un modelo de lenguaje con una rúbrica cuando hace falta juzgar cualidades subjetivas o de lenguaje natural (tono, precisión factual, completitud), lo que implica segundos de latencia por caso, costo en tokens y resultados no deterministas.
+- **LLM-as-a-Judge:** Delega la evaluación en un modelo de lenguaje con una rúbrica cuando hace falta juzgar cualidades subjetivas o de lenguaje natural (tono, precisión factual, completitud), lo que implica segundos de latencia por caso, costo en tokens y resultados no deterministas.
 
 ### Implementación
 

@@ -33,7 +33,3 @@ es un lenguaje de programación interpretado, de alto nivel, de propósito gener
 - [[modulos|Módulos]]
 - [[librerias|Librerías]]
 - [[testing|testing]]
-
-## Siguiente paso en el mapa
-
-- [[backend|Backend]]

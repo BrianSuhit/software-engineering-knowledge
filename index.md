@@ -1,19 +1,14 @@
-# Backend + AI Knowledge
+# Index
 
->*"AI won't replace humans — but humans with AI will replace humans without AI."* 
-> — **Karim Lakhani (2023)**
+Base técnica estructurada bajo **primeros principios**: entender cómo funciona cada pieza antes de escalar a abstracciones más complejas.
 
+**Reglas del espacio:** 
+- Notas cortas y atómicas; patrones, mecánica base y snippets esenciales. 
+- Contexto activo para consulta rápida y para agentes de código. 
+- Mapa modular organizado por pilares independientes.
 
-## Filosofía y Enfoque
+## Mapa de navegacion
 
-Para estructurar este repositorio aplico **primeros principios**: entender la mecánica fundamental de cómo funciona cada pieza de tecnología antes de escalar hacia abstracciones más complejas.
-
-Nada de escribir biblias aca. El objetivo de este espacio es:
--   Registrar patrones, snippets y funcionamiento base de algo.
--   Servir como contexto activo para mi y agentes de codigo al momento de hacer un proyecto.
--   Mantener un mapa interconectado y de consulta rápida de mi stack técnico.
---- 
-
-## Siguiente paso en el mapa
-
-- [[introduccion|Introduccion]]
+- [[fundamentos de software|fundamentos-de-software]]
+- [[software-factory|Software Factory]]
+- [[versionado de codigo|Versionado de código]]

@@ -59,7 +59,3 @@ Idempotencia: Garantizar que repetir una misma petición no duplique efectos. GE
 Paginación y filtros: Nunca devolver listas enormes de golpe. Se devuelven por partes (paginación por páginas, por cursores o con parámetros como offset y limit) y filtradas por Query para no saturar el servidor ni la red.
 
 CORS (Cross-Origin Resource Sharing): Cuando un frontend en el navegador habla con un backend en otro origen (distinto protocolo, dominio o puerto, incluso dentro de localhost), el navegador bloquea el pedido por seguridad a menos que el servidor habilite explícitamente los orígenes, métodos y headers permitidos.
-
-## Subnodos
-
-- [[fastAPI|FastAPI]]

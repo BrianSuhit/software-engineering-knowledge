@@ -12,7 +12,3 @@
 - [[ai-engineering/guardrails|Guardrails]]
 - [[ai-engineering/evals|Evals]]
 - [[ai-engineering/observation and tracing|Observation and Tracing]]
-
-## Siguiente paso en el mapa
-
-- [[deploy/deploy|Deploy]]
